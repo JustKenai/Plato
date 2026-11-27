@@ -1,13 +1,13 @@
-package cl.Producto;
+package cl.Plato;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ProductoApplication {
+public class PlatoApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(ProductoApplication.class, args);
+		SpringApplication.run(PlatoApplication.class, args);
 	}
 
 }
